@@ -79,6 +79,11 @@ This repo is a GitHub template. Click "Use this template" to make your own copy,
 and the workflow at `.github/workflows/tests.yml` runs your suite on every push
 and pull request with no extra setup.
 
+Heads up: this template's own CI badge is red, and that is expected. The files
+here ship as unsolved starters, so a plain `pytest` run fails until you fill in
+the missing pieces. Your copy goes green as you work through the ranks and
+complete the exercises.
+
 ## The Dojo
 
 Start at [aleksatvrdisic.dev/dojo](https://aleksatvrdisic.dev/dojo/) and work the
